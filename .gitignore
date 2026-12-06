@@ -1,0 +1,19 @@
+# java compiled files
+*.class
+
+# BUild Directories
+target/
+build/
+out/
+
+#IDLE files
+.vscode
+
+#Logs
+*.log
+
+#env
+.env
+.evn.*
+!.env.example
+*/*
